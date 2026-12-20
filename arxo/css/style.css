@@ -1,0 +1,251 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #24483e;
+    --cream: #faf7ef;
+    --gold: #e5c99a;
+}
+
+body {
+    margin: 0;
+    font: 16px/1.65 system-ui,sans-serif;
+    background: var(--cream);
+    color: #203b34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    color: inherit;
+}
+
+header,footer {
+    background: var(--green);
+    color: white;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+     background-color: #16352c;
+}
+
+html {
+    scroll-padding-top: 80px;
+}
+
+footer {
+    text-align: center;
+    padding: 24px;
+}
+
+.wrap {
+    width: min(1120px,92%);
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 0;
+}
+
+.brand {
+    font-weight: 750;
+    text-decoration: none;
+}
+
+#navlinks {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#navlinks a {
+    text-decoration: none;
+}
+
+.button,button {
+    display: inline-block;
+    background: var(--gold);
+    color: #203b34;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.toggle {
+    display: none;
+}
+
+.thelolefta {
+    background: var(--green);
+    color: white;
+    padding: 64px 0;
+}
+
+.thelolefta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.thelolefta img {
+       width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin-left: auto;
+
+}
+
+h1 {
+    font-size: clamp(2rem,5vw,3.8rem);
+    line-height: 1.12;
+    margin: 12px 0;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+.eyebrow {
+    letter-spacing: 2px;
+    font-size: .8rem;
+    color: var(--gold);
+}
+
+.section {
+    padding: 32px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.cards article,.panel {
+    background: white;
+    border: 1px solid #dedbd1;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.cards h3 {
+    margin-top: 0;
+}
+
+#map {
+    height: 320px;
+    background: #dce7dc;
+    border-radius: 12px;
+}
+
+.form-wrap {
+    width: min(480px,92%);
+    margin: 40px auto;
+}
+
+.panel h1 {
+    font-size: 1.8rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+input,select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aeb9b1;
+    border-radius: 6px;
+    font: inherit;
+    background: white;
+    color: #203b34;
+}
+
+form .button {
+    width: 100%;
+    margin-top: 20px;
+    background: var(--green);
+    color: white;
+}
+
+.error {
+    color: #982f29;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 24px;
+    padding: 32px 0;
+}
+
+.sidebar {
+    background: var(--green);
+    color: white;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 0;
+}
+
+.sidebar form button {
+    width: 100%;
+}
+
+:focus-visible {
+    outline: 3px solid #ac7234;
+    outline-offset: 3px;
+}
+
+@media(max-width:700px) {
+    .thelolefta-grid,.cards,.dashboard {
+        grid-template-columns: 1fr;
+    }
+    .thelolefta {
+        padding: 32px 0;
+    }
+    nav {
+        flex-wrap: wrap;
+    }
+    .toggle {
+        display: block;
+    }
+    #navlinks {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    #navlinks.open {
+        display: flex;
+    }
+    .sidebar {
+        padding: 14px;
+    }
+}

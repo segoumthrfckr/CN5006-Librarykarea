@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="el">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
+        <title>H δημοτική Βιβλιοθήκη του Καρέα</title>
+        <link rel="stylesheet" href="css/style.css?v=2">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    </head>
+    <body>
+        <header>
+            <nav class="wrap">
+                <a class="brand" href="index.html">H δημοτική Βιβλιοθήκη του Καρέα</a>
+                <button type="button" class="toggle" aria-expanded="false" aria-controls="navlinks">Μενού</button>
+                <div id="navlinks">
+                    <a href="index.html">Αρχική</a>
+                    <a href="index.html#about">Πληροφορίες</a>
+                    <a href="login.php">Σύνδεση</a>
+                    <a class="button" href="register.php">Εγγραφή</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="thelolefta">
+                <div class="wrap thelolefta-grid">
+                    <div>
+                        <p style="font-size:20px;margin-bottom: 2px;" class="eyebrow">Ένα μέρος χαλάρωσης και ηρεμίας</p>
+                        <h1 style="font-size:50px,margin-top:0px";>Γίνε και εσύ ένας βιβλιοφάγος</h1>
+                        <p>Ανακάλυψε την μεγάλη ποικιλία της δημοτικής βιβλιοθήκης του Καρέα και γίνε μέλος της κοινότητάς μας.</p>
+                        <br>
+                        <a class="button" href="register.php">Γίνε μέλος</a>
+                    </div>
+                    <img src="pictures/pexels-technobulka-2908984-1024x683.jpg" >
+                </div>
+            </section>
+            <section id="about" class="wrap section">
+                <h2>Γνωρίστε την δημοτική βιβλιοθήκη του Καρέα</h2>
+                <br>
+                <div class="cards">
+                    <article>
+                        <h3>Κατάλογος</h3>
+                        <p>Ανακαλύψτε όλους τους τίτλους και τους συγγραφείς μας.</p>
+                    </article>
+                    <article>
+                        <h3>Κρατήσεις</h3>
+                        <p>Κάντε κράτηση το επόμενο βιβλίο σας.</p>
+                    </article>
+                    <article>
+                        <h3>Δανεισμοί</h3>
+                        <p>Δείτε τα βιβλία που έχετε δανειστεί.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="wrap section">
+                <h2>Πού θα μας βρείτε</h2>
+                <p>Λεωφ.Καρέα 120, Βύρωνας 16233       Τηλ:2107643102</p>
+                <div id="map">
+                </div>
+                <p id="map-status" role="status">
+                </p>
+            </section>
+        </main>
+        <footer>© 2026 H δημοτική Βιβλιοθήκη του Καρέα</footer>
+        <script src="js/script.js">
+        </script>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+        </script>
+        <script src="js/map.js">
+        </script>
+    </body>
+</html>
